@@ -227,7 +227,7 @@ export default function App() {
       const insights = await getMarketInsights(WATCHLIST);
       if (!insights) throw new Error("Could not fetch market insights. Please try again later.");
       
-      const debateResult = await runAgentDebate(portfolio, insights, messages);
+      const debateResult = await runAgentDebate(portfolio, insights);
       const { messages: newMessages, decision } = debateResult;
       
       if (newMessages.length === 0) throw new Error("Agent debate failed to start.");
