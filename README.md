@@ -1,5 +1,7 @@
 # AI-Trader
 
+> **Archived:** this repository is read-only and no longer maintained. You can still fork it.
+
 AI-assisted trading web app built with React, Vite and the Gemini API.
 
 **Live demo:** https://ai-trader-beta.vercel.app
